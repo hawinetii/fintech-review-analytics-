@@ -12,3 +12,4 @@
 2. Sentiment Analysis
 3. PostgreSQL Database Engineering
 4. Insights and Recommendations
+# fintech-review-analytics-
